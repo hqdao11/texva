@@ -1,0 +1,6 @@
+{
+  "name": "texva",
+  "description": "Ứng dụng tạo dãy chữ/số ngẫu nhiên, tổ hợp 3-4-5 kí tự, hoán vị văn bản và chuỗi có kí tự cố định.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

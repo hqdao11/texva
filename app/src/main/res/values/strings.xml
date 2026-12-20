@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">texva</string>
+    <string name="app_tagline">Tạo dãy chữ &amp; tổ hợp</string>
+
+    <!-- Modes -->
+    <string name="mode_random">Ngẫu nhiên</string>
+    <string name="mode_arrange">Sắp xếp</string>
+    <string name="mode_fixed">Cố định</string>
+
+    <!-- Common -->
+    <string name="length_label">Độ dài dãy</string>
+    <string name="total_possible_label">Tổng khả năng</string>
+    <string name="length_option_format">%1$d kí tự</string>
+    <string name="cd_decrease_length">Giảm độ dài dãy</string>
+    <string name="cd_increase_length">Tăng độ dài dãy</string>
+    <string name="pool_label">Nhóm kí tự</string>
+    <string name="pool_lower">a–z</string>
+    <string name="pool_upper">A–Z</string>
+    <string name="pool_digits">0–9</string>
+    <string name="pool_custom_label">Kí tự thêm (tùy chọn)</string>
+    <string name="pool_custom_hint">Ví dụ: $@#</string>
+    <string name="generate_action">Tạo dãy</string>
+    <string name="generating_action">Đang tạo…</string>
+    <string name="clear_action">Xóa</string>
+    <string name="copy_all_action">Sao chép</string>
+    <string name="download_txt_action">Tải .txt</string>
+    <string name="saving_txt_action">Đang lưu…</string>
+    <string name="share_action">Chia sẻ</string>
+    <string name="search_hint">Lọc kết quả…</string>
+    <string name="copied_single">Đã sao chép: %1$s</string>
+    <string name="copied_all">Đã sao chép %1$d kết quả</string>
+    <string name="copied_empty">Chưa có kết quả để sao chép</string>
+    <string name="saved_txt_success">Đã lưu %1$s kết quả vào file .txt</string>
+    <string name="saved_txt_partial">Đã lưu %1$s kết quả (trang hiện tại) vào file .txt</string>
+    <string name="saved_txt_error">Không thể lưu file .txt. Vui lòng thử lại.</string>
+    <string name="cd_download_txt">Tải file txt chứa các kết quả</string>
+    <string name="share_chooser_title">Chia sẻ danh sách từ texva</string>
+    <string name="results_title">Kết quả</string>
+    <string name="empty_title">Sẵn sàng tạo dãy</string>
+    <string name="empty_subtitle">Chọn chế độ ở trên rồi nhấn Tạo dãy. Chạm vào từng kết quả để sao chép nhanh.</string>
+
+    <!-- Random mode -->
+    <string name="random_type_sample">Ngẫu nhiên</string>
+    <string name="random_type_all">Tất cả khả năng</string>
+    <string name="quantity_label">Số lượng tạo</string>
+    <string name="allow_repeat_label">Cho phép lặp kí tự trong dãy</string>
+    <string name="unique_results_label">Không trùng kết quả</string>
+
+    <!-- Arrange mode -->
+    <string name="arrange_input_label">Nhập kí tự hoặc văn bản cần sắp xếp</string>
+    <string name="arrange_input_hint">Ví dụ: z y v hoặc zyv</string>
+    <string name="arrange_ignore_spaces">Bỏ qua dấu cách</string>
+    <string name="arrange_perm_no_repeat">Hoán vị (không lặp)</string>
+    <string name="arrange_perm_repeat">Tất cả (cho lặp lại)</string>
+    <string name="arrange_output_length">Độ dài kết quả</string>
+    <string name="arrange_tokens_label">Các kí tự (%1$d)</string>
+
+    <!-- Fixed mode -->
+    <string name="fixed_char_label">Kí tự cố định phải có</string>
+    <string name="fixed_char_hint">Ví dụ: $</string>
+    <string name="fixed_position_label">Vị trí cố định</string>
+    <string name="fixed_pos_any">Bất kỳ</string>
+    <string name="fixed_pos_slot">Vị trí %1$d</string>
+    <string name="fixed_extra_pool_label">Điền các vị trí còn lại bằng</string>
+    <string name="fixed_custom_only_hint">Hoặc nhập nhóm riêng ở ô bên dưới</string>
+    <string name="fixed_fill_custom_label">Nhóm kí tự riêng (để trống nếu dùng nhóm trên)</string>
+    <string name="fixed_fill_custom_hint">Ví dụ: xy hoặc 123</string>
+    <string name="fixed_allow_repeat">Cho phép lặp kí tự điền</string>
+
+    <!-- Separators -->
+    <string name="sep_label">Kiểu phân cách khi chép</string>
+    <string name="sep_newline">Xuống dòng</string>
+    <string name="sep_space">Dấu cách</string>
+    <string name="sep_comma">Dấu phẩy</string>
+
+    <!-- Pagination -->
+    <string name="page_prev">Trang trước</string>
+    <string name="page_next">Trang sau</string>
+    <string name="page_info">Trang %1$d / %2$d</string>
+    <string name="large_space_notice">Tổng số khả năng rất lớn. Đang hiển thị từng trang %1$d kết quả để máy luôn mượt.</string>
+
+    <!-- Validation -->
+    <string name="error_empty_pool">Hãy chọn ít nhất 1 nhóm kí tự hoặc nhập kí tự thêm.</string>
+    <string name="error_empty_arrange">Hãy nhập ít nhất 1 kí tự để sắp xếp.</string>
+    <string name="error_empty_fixed">Hãy nhập kí tự cố định (ví dụ: $).</string>
+    <string name="error_fixed_too_long">Kí tự cố định dài hơn độ dài dãy đã chọn.</string>
+    <string name="error_not_enough_unique">Không đủ kí tự khác nhau để tạo dãy không lặp.</string>
+    <string name="error_empty_fill_pool">Hãy chọn nhóm kí tự để điền các vị trí còn lại.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_copy_all">Sao chép tất cả kết quả</string>
+    <string name="cd_share">Chia sẻ kết quả</string>
+    <string name="cd_clear_results">Xóa danh sách kết quả</string>
+    <string name="cd_decrease_count">Giảm số lượng</string>
+    <string name="cd_increase_count">Tăng số lượng</string>
+    <string name="cd_clear_input">Xóa văn bản đã nhập</string>
+    <string name="cd_toggle_search">Tìm kiếm trong kết quả</string>
+    <string name="cd_theme_toggle">Chuyển giao diện sáng/tối</string>
+    <string name="cd_shuffle_again">Tạo lại ngẫu nhiên</string>
+</resources>
